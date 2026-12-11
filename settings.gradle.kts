@@ -1,8 +1,8 @@
 pluginManagement {
     repositories {
         google()
-        // Google's Maven answers 404 from Iran, so the Android Gradle plugin comes from Myket's mirror of it.
-        maven("https://maven.myket.ir") { content { includeGroupByRegex("(androidx|com\\.android|com\\.google\\.android)(\\..*)?") } }
+        // Google's Maven answers 404 from Iran, so the Android build tools come from Myket's mirror of it.
+        maven("https://maven.myket.ir") { content { includeGroupByRegex("(androidx|com\\.android|com\\.google\\.android|com\\.google\\.testing)(\\..*)?") } }
         mavenCentral()
         gradlePluginPortal()
     }
@@ -10,7 +10,7 @@ pluginManagement {
 dependencyResolutionManagement {
     repositories {
         google()
-        maven("https://maven.myket.ir") { content { includeGroupByRegex("(androidx|com\\.android|com\\.google\\.android)(\\..*)?") } }
+        maven("https://maven.myket.ir") { content { includeGroupByRegex("(androidx|com\\.android|com\\.google\\.android|com\\.google\\.testing)(\\..*)?") } }
         mavenCentral()
     }
 }
